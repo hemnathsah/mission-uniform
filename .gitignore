@@ -1,0 +1,48 @@
+# Flutter / Dart generated files
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+coverage/
+
+# IDE and OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Android / Gradle local and generated files
+android/.gradle/
+android/.kotlin/
+android/local.properties
+android/key.properties
+android/**/build/
+android/app/*.jks
+android/app/*.keystore
+android/app/*.p12
+android/app/google-services.json
+
+# Signing material and private configuration
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+secrets.*
+credentials.*
+
+# Local databases, logs, backups, and built packages
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.bak
+*.backup
+*.apk
+*.aab
